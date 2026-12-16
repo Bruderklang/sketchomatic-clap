@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="734" alt="Sketchomatic by Bruderklang" src="images/logo.png">
+  <img width="1300" alt="Sketchomatic by Bruderklang" src="images/logo.png">
 </p>
 
 # Sketchomatic for MPC Sample (running Melodee OS)
