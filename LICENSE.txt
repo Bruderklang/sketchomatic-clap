@@ -1,0 +1,27 @@
+Sketchomatic for MPC Sample - Freeware License
+Copyright (c) 2026 Bruderklang. All rights reserved.
+
+This license covers the Sketchomatic plug-in files for the MPC Sample published
+by Bruderklang (the "Software").
+
+You may:
+- use the Software free of charge, for personal and commercial work
+- sell, publish and perform anything you make with it. Your music, MIDI and
+  recordings are yours: no royalties, no credit needed
+- share unmodified copies free of charge, with this file and
+  THIRD_PARTY_LICENSES.txt included
+
+You may not, without written permission from Bruderklang:
+- sell, rent or sublicense the Software
+- include it in anything paid for, such as a plug-in bundle, sample pack,
+  memory card or device
+- distribute modified copies, or present the Software as your own
+
+Third-party components keep their own licenses, listed in
+THIRD_PARTY_LICENSES.txt. Nothing here limits your rights under them.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT THE LAW ALLOWS, BRUDERKLANG IS NOT LIABLE FOR ANY DAMAGE
+OR LOSS OF DATA ARISING FROM ITS USE.
+
+Contact: michal@bruderklang.com
